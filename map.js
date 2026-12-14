@@ -1108,7 +1108,7 @@ const failures = new Set();
 let active = null, filter = "All", admin = false, resolving = false;
 let data = {}; // user-owned photos, photo annotations, independent field coordinates
 let db = null, saveChain = Promise.resolve(), persistStatus = "Local backup recommended.";
-const validPhoto = s => typeof s === "string" && /^photos\/[a-z_]+-[0-9]{2}\.(jpg|png|webp)$/.test(s);
+const validPhoto = s => typeof s === "string" && /^photos\/(?:photos\/)?[a-z_]+-[0-9]{2}\.(jpg|png|webp)$/.test(s);
 function validCoords(c) {
   return Array.isArray(c) && c.length === 3 && c.every(Number.isFinite) &&
     c[0] > 121.49 && c[0] < 121.54 && c[1] > 25.035 && c[1] < 25.085 && c[2] > -10 && c[2] < 200;
