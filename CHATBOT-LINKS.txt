@@ -1,0 +1,68 @@
+Replace BASE_URL with your actual public website address, ending in /.
+
+Wang Tea Taipei
+BASE_URL?building=wang
+
+Linwuhu Main Building (Lin Family Ancestral House)
+BASE_URL?building=lin
+
+Yehjinfa Rice Story Museum
+BASE_URL?building=yeh
+
+Backer House
+BASE_URL?building=backer
+
+A.S. Watson Building
+BASE_URL?building=watson
+
+Chen Tian-lai Residence
+BASE_URL?building=chen
+
+Lee Chun-sheng Memorial Church
+BASE_URL?building=lee_mem
+
+Starbucks Bao-an Store
+BASE_URL?building=starbucks
+
+Koo Family Salt Hall
+BASE_URL?building=koo_salt
+
+Sin Hong Choon Tea House
+BASE_URL?building=sin
+
+Kuo’s Astral Bookshop
+BASE_URL?building=kuo_books
+
+Lee Cake Shop
+BASE_URL?building=lee_cake
+
+URS 127 Design Gallery
+BASE_URL?building=urs
+
+Jin Vin Bakery
+BASE_URL?building=jin
+
+Xiangfaxing Building
+BASE_URL?building=sheng
+
+Wan Yi Shang Dian Building
+BASE_URL?building=wan
+
+Liu Heng Yu Hang Building
+BASE_URL?building=liu
+
+Ziyang Douxianpu (Ziyang Wagashi)
+BASE_URL?building=ziyang
+
+Taipei City Reserved Command
+BASE_URL?building=fire
+
+Du Jia A-Ma Building
+BASE_URL?building=du
+
+Former Taipei North Police Station
+BASE_URL?building=police
+
+Taipei Dihua Street Post Office
+BASE_URL?building=post_office
+
